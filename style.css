@@ -1,0 +1,169 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+h1, h2, h5 {
+    font-family: 'Playfair Display', serif;
+}
+
+.hero {
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/37/The_skyline_of_Pudong_at_night.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 150px 0 100px;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.navbar {
+    background-color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.navbar-brand, .nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #ccc !important;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 2px;
+    background-color: #dc3545;
+}
+
+#modern {
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/37/The_skyline_of_Pudong_at_night.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    padding: 60px 0;
+    color: white;
+    position: relative;
+}
+
+#modern::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+#modern .container {
+    position: relative;
+    z-index: 2;
+}
+
+#traditional {
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/9/95/Yu_Yuan_Gardens_and_Bazaar_%283019260559%29.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+    padding: 60px 0;
+    color: white;
+    position: relative;
+}
+
+#traditional::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+#traditional .container {
+    position: relative;
+    z-index: 2;
+}
+
+.card {
+    background-color: transparent;
+    border: none;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.5);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.card-body {
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(15px);
+    border-radius: 0 0 10px 10px;
+    padding: 20px;
+    color: white;
+}
+
+.btn-outline-light {
+    border-color: white;
+    color: white;
+}
+
+.btn-outline-light:hover {
+    background-color: white;
+    color: #333;
+}
+
+.separator {
+    height: 150px;
+    background-image: url('https://freesvg.org/img/Asian-Dragon-Line-Art-2.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: opacity(0.3);
+    margin: 40px 0;
+}
+
+footer {
+    background-color: #212529;
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
